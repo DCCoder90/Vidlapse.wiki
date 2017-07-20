@@ -1,0 +1,1 @@
+Lapser is a MonoBehavior script that is intended to be added to a game object to easily interface with VidLapse.  No documentation is necessary here.
