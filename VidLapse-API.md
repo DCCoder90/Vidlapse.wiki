@@ -98,57 +98,58 @@ lapse.CreateMovie();
 * int height - Height of the video to be created
 * int framerate - Framerate of the video to be created
 Example:
+
 ```
 lapse.CreateMovie(240,180,20);
 ```
 
-#Getters/Setters
+# Getters/Setters
 
-###float Frequency
-*Getter/Setter to set the image capture frequency in seconds
+### float Frequency
+* Getter/Setter to set the image capture frequency in seconds
 Example:
 ```
 VidLapse lapse = new VidLapse();
 lapse.Frequency = 1f;
 ```
 
-###bool SaveToDesktop
-*Getter/Setter to save the video on desktop or not
+### bool SaveToDesktop
+* Getter/Setter to save the video on desktop or not
 Example:
 ```
 VidLapse lapse = new VidLapse();
 lapse.SaveToDesktop = true;
 ```
 
-###int Stored
-*Getter that contains the number of images currently stored
+### int Stored
+* Getter that contains the number of images currently stored
 Example:
 ```
 VidLapse lapse = new VidLapse();
 Debug.Log("Number of images stored: "+lapse.Stored);
 ```
 
-###string MovieName
-*Getter/Setter to set the name of the video to be created
+### string MovieName
+* Getter/Setter to set the name of the video to be created
 Example:
 ```
 VidLapse lapse = new VidLapse();
 lapse.MovieName = "My new movie";
 ```
 
-###string Folder
-*Getter/Setter to set the directory images will be stored in
+### string Folder
+* Getter/Setter to set the directory images will be stored in
 Example:
 ```
 VidLapse lapse = new VidLapse();
 lapse.Folder="Images";
 ```
 
-###float VideoProgress
-*Getter to determine progress of movie creation
+### float VideoProgress
+* Getter to determine progress of movie creation
 
-###bool Record
-*Getter/Setter to determine if recording and/or to stop recording
+### bool Record
+* Getter/Setter to determine if recording and/or to stop recording
 Example:
 ```
 VidLapse lapse = new VidLapse();
